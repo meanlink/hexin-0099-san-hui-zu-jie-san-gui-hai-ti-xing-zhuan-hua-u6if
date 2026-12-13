@@ -1,0 +1,8 @@
+[
+  {"loan":"LOAN-MARL","borrower":"RIDER-MARL","umbrella":"BLUE-701","station":"BAY-DOME",
+   "checkout":"2033-05-04T09:30:00+08:00","due":"2033-05-04T20:00:00+08:00"},
+  {"loan":"LOAN-WICK","borrower":"RIDER-WICK","umbrella":"TEAL-180","station":"BAY-DOME",
+   "checkout":"2033-05-04T10:30:00+08:00","due":"2033-05-04T21:30:00+08:00"},
+  {"loan":"LOAN-LOOM","borrower":"RIDER-LOOM","umbrella":"GREY-382","station":"UPPER-RACK",
+   "checkout":"2033-05-04T11:30:00+08:00","due":"2033-05-04T18:00:00+08:00"}
+]

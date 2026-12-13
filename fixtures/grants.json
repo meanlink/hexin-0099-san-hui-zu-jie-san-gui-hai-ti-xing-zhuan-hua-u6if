@@ -1,0 +1,8 @@
+[
+  {"borrower":"RIDER-MARL","revision":0,"action":"grant","signature":"CONSENT-MARL","channel":"sms",
+   "as_of":"2033-05-04T08:00:00+08:00","expires":"2033-05-08T08:00:00+08:00","quiet_from":1290,"quiet_to":540},
+  {"borrower":"RIDER-WICK","revision":0,"action":"grant","signature":"CONSENT-WICK","channel":"sms",
+   "as_of":"2033-05-04T08:00:00+08:00","expires":"2033-05-08T08:00:00+08:00","quiet_from":1260,"quiet_to":600},
+  {"borrower":"RIDER-LOOM","revision":0,"action":"grant","signature":"CONSENT-LOOM","channel":"email",
+   "as_of":"2033-05-04T08:00:00+08:00","expires":"2033-05-08T08:00:00+08:00","quiet_from":1140,"quiet_to":600}
+]
